@@ -1,0 +1,15 @@
+* text=auto
+*.cs text
+*.unity text
+*.prefab text
+*.meta text
+*.ps1 text eol=crlf
+*.docx binary
+*.pptx binary
+*.mp4 binary
+*.wav binary
+*.jpg binary
+*.ico binary
+*.exe binary
+*.dll binary
+Unity-Windows/** -text
